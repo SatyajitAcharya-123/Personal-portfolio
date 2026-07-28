@@ -1,0 +1,29 @@
+body{
+    background-color:rgb(249, 249, 249);
+}
+h1{
+    color :black;
+    text-align: center;
+    font-size: 25px;
+    border: 2.56525px solid;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: underline;
+}
+p{
+    color: rgb(21, 19, 21);
+    font-size: 20px;
+    background-color: beige;
+}
+button{
+    display :inline;
+    background-color: yellow;
+    border: 3px solid;
+    border-radius: 20px;
+    margin: 10px;
+    
+    width: 100px;
+    height: 100px;
+}
+.hello{
+    color: blue;
+}
